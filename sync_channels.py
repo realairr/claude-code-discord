@@ -42,7 +42,7 @@ def api(token: str, method: str, path: str, body: dict | None = None):
     req = urllib.request.Request(API + path, data=data, method=method, headers={
         "Authorization": f"Bot {token}",
         "Content-Type": "application/json",
-        "User-Agent": "claude-code-discord (https://github.com/c-airr/claude-code-discord, 1.0)",
+        "User-Agent": "claude-code-discord (https://github.com/realairr/claude-code-discord, 1.0)",
     })
     with urllib.request.urlopen(req, timeout=20) as r:
         return json.loads(r.read())

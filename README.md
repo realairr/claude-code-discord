@@ -29,7 +29,7 @@ Tested on Debian and Ubuntu. You need `sudo`, a Claude account, and a Discord bo
 ### 2. This repo
 
 ```bash
-git clone https://github.com/c-airr/claude-code-discord.git
+git clone https://github.com/realairr/claude-code-discord.git
 cd claude-code-discord
 ./install.sh
 ```
@@ -136,7 +136,7 @@ Sprawdzone na Debianie i Ubuntu. Potrzebny jest `sudo`, konto Claude i token bot
 ### 2. To repozytorium
 
 ```bash
-git clone https://github.com/c-airr/claude-code-discord.git
+git clone https://github.com/realairr/claude-code-discord.git
 cd claude-code-discord
 ./install.sh
 ```
