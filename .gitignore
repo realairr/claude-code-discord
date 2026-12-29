@@ -15,3 +15,8 @@ README.draft.md
 *.ppk
 id_*
 !id_*.pub
+
+# backups & logs
+*.bak
+*.bak-*
+*.log
